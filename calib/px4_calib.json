@@ -1,0 +1,60 @@
+{
+ "multirotor": {
+  "flights": 7576,
+  "hours": 2152.5,
+  "terminate": 29,
+  "descend": 147,
+  "failsafe_per_h": 0.08177,
+  "failsafe_ci": [
+   0.07013,
+   0.09478
+  ],
+  "rated_flights": 1979,
+  "rated_hours": 363.0,
+  "crash_sw_hw": 3,
+  "crash_per_h": 0.00826,
+  "crash_ci": [
+   0.0017,
+   0.02415
+  ],
+  "labeled_hw_sw_sensor": 5,
+  "mission_then_rtl_land_frac": 0.628,
+  "dur_min_p": {
+   "p10": 10.3,
+   "p25": 10.8,
+   "p50": 13.1,
+   "p75": 20.0,
+   "p90": 28.0,
+   "p99": 55.0
+  }
+ },
+ "fixedwing_vtol": {
+  "flights": 3878,
+  "hours": 1878.4,
+  "terminate": 22,
+  "descend": 78,
+  "failsafe_per_h": 0.05324,
+  "failsafe_ci": [
+   0.04331,
+   0.06475
+  ],
+  "rated_flights": 49,
+  "rated_hours": 19.9,
+  "crash_sw_hw": 2,
+  "crash_per_h": 0.10035,
+  "crash_ci": [
+   0.01215,
+   0.36248
+  ],
+  "labeled_hw_sw_sensor": 8,
+  "mission_then_rtl_land_frac": 0.293,
+  "dur_min_p": {
+   "p10": 11.5,
+   "p25": 14.1,
+   "p50": 20.7,
+   "p75": 35.7,
+   "p90": 61.1,
+   "p99": 106.4
+  }
+ }
+}
