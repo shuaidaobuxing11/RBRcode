@@ -1,0 +1,12 @@
+{
+  "timing": {
+    "control": "fixed360",
+    "agent": "T04",
+    "one_factor": "fixed360"
+  },
+  "candidate": {
+    "control": "max_slack",
+    "agent": "C12",
+    "one_factor": "C12"
+  }
+}

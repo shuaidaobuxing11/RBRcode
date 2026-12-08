@@ -38,7 +38,14 @@ classdef nstyle
             % 竖向雨云图：右侧半小提琴 + 箱线 + 左侧抖动散点
             if nargin < 5, w = 0.35; end
             d = d(:); d = d(~isnan(d));
-            [fy, yy] = ksdensity(d, linspace(min(d) - 0.1 * range(d), max(d) + 0.1 * range(d), 200));
+            span = max(d) - min(d);
+            yy = linspace(min(d) - 0.1 * span, max(d) + 0.1 * span, 200);
+            if exist('ksdensity', 'file') == 2
+                fy = ksdensity(d, yy);
+            else
+                bandwidth = max(1.06 * std(d) * numel(d)^(-1/5), eps);
+                fy = mean(exp(-0.5 * ((yy - d) / bandwidth).^2), 1);
+            end
             fy = fy / max(fy) * w;
             patch(a, [x + 0.04 + fy, x + 0.04 * ones(size(fy))], [yy fliplr(yy)], col, 'FaceAlpha', 0.35, 'EdgeColor', col, 'LineWidth', 0.6);
             q = quantile(d, [0.25 0.5 0.75]);

@@ -1,0 +1,7 @@
+planned_on,joint,sigma,multi_batches,multi_assignments,different_batches,lower_cost_batches,cost_saved,greedy_cost,planned_multi_exit,random_multi_exit,planned_exit_with_roles,random_exit_with_roles,phase_roles,phase_with_vol,phase_violations,phase_max
+False,False,0,1934.0,3934.0,552.0,507.0,212100.84089433102,29107656.90901468,791,106,7325,415,643488,2162,0,1
+False,True,0,1917.0,3891.0,529.0,495.0,194608.7914988741,28940555.592559215,791,105,7331,414,643080,2172,0,1
+False,True,600,,,,,,,790,107,7232,417,642720,2137,0,1
+True,False,0,1220.0,1645.0,68.0,59.0,26362.5692304305,16012586.466088817,309,104,5476,467,638784,1322,0,1
+True,True,0,1223.0,1646.0,67.0,59.0,26494.712178367055,16028130.126334526,304,104,5467,465,638760,1326,0,1
+True,True,600,,,,,,,452,104,6382,456,640464,1434,0,1

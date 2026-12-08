@@ -1,0 +1,10 @@
+Original input: archived original experiment
+Scenario: ev01_p37; seed=0; K=6; hold=True; tele
+Compared metrics: done_frac, early_swaps, emerg, lost_bytes, nohandover, pause, planned, replans, switches, sync_bytes, vac_events, vac_fail, vac_initial, vac_interrupted, vac_planned_gap, vac_succ_fail, vacancy, value, voluntary
+Tolerance: relative=1e-10, absolute=1e-10. Runtime excluded.
+PASS M0: 19 metrics, max abs error=0
+PASS M1: 19 metrics, max abs error=0
+PASS M2: 19 metrics, max abs error=0
+PASS RBR: 19 metrics, max abs error=0
+PASS A_unb: 19 metrics, max abs error=0
+PASS A_noVol: 19 metrics, max abs error=0

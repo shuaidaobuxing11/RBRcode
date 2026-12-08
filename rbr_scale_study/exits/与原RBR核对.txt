@@ -1,0 +1,1 @@
+98 pairs × 19 scientific metrics; max abs diff 0

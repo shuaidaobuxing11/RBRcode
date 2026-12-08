@@ -1,0 +1,9 @@
+{
+  "events": 49,
+  "roles": 1176,
+  "segments": 10615,
+  "switches": 675,
+  "repeated_segments": 0,
+  "max_per_segment": 1,
+  "checked_main_switch_totals": 49
+}

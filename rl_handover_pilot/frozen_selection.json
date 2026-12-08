@@ -1,0 +1,39 @@
+{
+  "train_fires": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    19,
+    22,
+    23
+  ],
+  "test_fires": [
+    4,
+    6,
+    8,
+    9,
+    13,
+    17,
+    20,
+    21
+  ],
+  "selection": {
+    "timing": {
+      "control": "fixed360",
+      "agent": "T04"
+    },
+    "candidate": {
+      "control": "max_slack",
+      "agent": "C12"
+    }
+  },
+  "value_margin": 0.2
+}

@@ -7,3 +7,10 @@ data/
 results/
 figs/
 matlab/data/
+
+# Local simulation state and downloadable annual inputs
+*.sqlite
+*.sqlite-*
+**/year2025/raw/
+**/year2025/events/event_*.csv
+**/extension/events/event_*.csv
