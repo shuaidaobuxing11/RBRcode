@@ -40,3 +40,5 @@ python3 rbr_scale_study/analyze_scale.py
 python3 rbr_scale_study/exits/analyze_exits.py
 python3 rbr_scale_study/make_tables.py
 ```
+
+[大规模实验结果图集（PDF）](rbr_scale_study/图集/大规模实验结果图集.pdf)分三页展示规模效应、提前交接与联合接替、自愿切换与理论边界。[绘图脚本](rbr_scale_study/plot_paper_figures.py)从仓库的结果表重新生成图集。
